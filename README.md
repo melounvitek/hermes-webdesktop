@@ -1,10 +1,11 @@
 # Hermes Webdesktop
 
-**No longer needed.** Hermes now has its own web app: `hermes webapp` serves
-the Desktop workspace in any browser, with a built-in terminal, sign-in gate
-and updates through `hermes update`. Use that instead. This repository is
-frozen — no more releases, fixes or syncs — but existing installs keep
-working, and the frozen frontend will drift from newer Hermes versions.
+> [!IMPORTANT]
+> **No longer needed.** Hermes now has its own web app: `hermes webapp` serves
+> the Desktop workspace in any browser, with a built-in terminal, sign-in gate
+> and updates through `hermes update`. Use that instead. This repository is
+> frozen — no more releases, fixes or syncs — but existing installs keep
+> working, and the frozen frontend will drift from newer Hermes versions.
 
 The [Hermes Desktop](https://hermes-agent.nousresearch.com/desktop), just running in your browser. No Electron or frontend build required. Unofficial project, obviously :-).
 
